@@ -1,0 +1,12 @@
+{
+  "type": "record",
+  "name": "SensorEvent",
+  "namespace": "smartcity",
+  "fields": [
+    { "name": "sensor_id", "type": "string" },
+    { "name": "city", "type": "string" },
+    { "name": "timestamp", "type": "string" },
+    { "name": "co2", "type": ["null", "double"] },
+    { "name": "temperature", "type": ["null", "double"] }
+  ]
+}

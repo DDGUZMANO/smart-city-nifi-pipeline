@@ -1,0 +1,35 @@
+version: "3.8"
+
+services:
+  nifi:
+    image: apache/nifi:2.0.0
+    container_name: nifi_eco
+    ports:
+      - "8443:8443"
+    environment:
+      - SINGLE_USER_CREDENTIALS_USERNAME=${NIFI_ROOT_USER}
+      - SINGLE_USER_CREDENTIALS_PASSWORD=${NIFI_ROOT_PASSWORD}
+    volumes:
+
+      - ./data/input:/opt/nifi/nifi-current/data/input
+      - ./nifi/schemas:/opt/nifi/nifi-current/conf/schemas
+      - ./drivers:/opt/nifi/nifi-current/drivers
+      - ./gcp:/opt/nifi/nifi-current/gcp
+    networks:
+      - smart_city_net
+
+  postgres:
+    image: postgres:15
+    container_name: postgres_eco
+    environment:
+      - POSTGRES_USER=usuario_nifi
+      - POSTGRES_PASSWORD=password_nifi
+      - POSTGRES_DB=eco_data
+    ports:
+      - "5433:5432"
+    networks:
+      - smart_city_net
+
+networks:
+  smart_city_net:
+    driver: bridge

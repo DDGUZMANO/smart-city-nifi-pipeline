@@ -1,0 +1,11 @@
+# Secretos y claves
+.env
+gcp/clave-gcp.json
+venv/
+
+# Drivers y datos temporales
+drivers/*.jar
+data/input/*
+
+# Archivos de sistema
+.DS_Store
