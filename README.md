@@ -43,12 +43,12 @@ Se han configurado umbrales de **Backpressure** en las conexiones críticas. Est
 ### Flujo en Apache NiFi
 El pipeline procesa eventos activamente, distribuyéndolos de forma balanceada hacia la base de datos y el almacenamiento en la nube.
 
-![Pipeline de NiFi](./screenshots/nifi-flow.png)
+![Pipeline de NiFi](./img/nifi-flow.png)
 
 ### Almacenamiento en Google Cloud Storage
 Confirmación de archivos JSON generados y almacenados con éxito en el bucket `data-sensores-smartcity-2026`.
 
-![Objetos en GCP Bucket](./screenshots/gcp-storage.png)
+![Objetos en GCP Bucket](./img/gcp-storage.png)
 
 ---
 
