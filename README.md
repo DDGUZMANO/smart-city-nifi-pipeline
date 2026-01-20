@@ -19,7 +19,7 @@ El flujo de datos sigue un patrón de diseño orientado a eventos:
 
 ## 🛠️ Stack Tecnológico
 
-* **Orquestador**: Apache NiFi 2.0.0 (ejecutándose sobre Java 11) [cite: 2026-01-14].
+* **Orquestador**: Apache NiFi 2.0.0 (ejecutándose sobre Java 11).
 * **Base de Datos**: PostgreSQL 15.
 * **Cloud**: Google Cloud Platform (GCS).
 * **Infraestructura**: Docker & Docker Compose.
